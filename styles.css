@@ -1,0 +1,42 @@
+body{
+  margin: 0;
+  background-color: red;
+  font-family: Georgia, 'Times New Roman', Times, serif, serif;
+  color: #f0c14b
+}
+#header {
+  background-color: #fffb2b;
+  text-align: center;
+  padding: 50px 20px
+}
+#Breakfast {
+  background-color: #ffffff;
+  color: yellow;
+}
+#footer p{
+  background-color: white;
+}
+#MILKSHAKES{
+  background-color: yellow;
+
+}
+#starters h2, 
+#starters .price{
+ 
+   color: #7fd1c1;
+}
+#dessert {
+  background-color: white;
+  
+}
+
+#mains h2,
+#mains .price{
+  color: #f0c14b;
+  
+}
+#drinks{
+  background-color: yellow;
+  
+}
+
